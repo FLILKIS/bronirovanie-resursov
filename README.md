@@ -62,14 +62,3 @@ bronirovanie-resursov/
 ├── vite.config.js
 └── package.json
 ```
-
-## Публикация на GitHub Pages
-
-В `vite.config.js` указано `base: './'`, а роутер использует hash-историю, поэтому сборка из `dist/` работает на GitHub Pages без дополнительных настроек.
-
-Сайт опубликован из ветки `main`, папка `/docs` (туда положена свежая сборка `dist/`). После изменений в исходниках:
-
-```bash
-npm run build
-# скопировать содержимое dist/ в docs/ и закоммитить
-```
